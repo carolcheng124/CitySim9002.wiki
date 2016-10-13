@@ -1,6 +1,6 @@
 Hello @carolcheng124,
 
-Your program and test code look good. Here are some notes.
+Your program and test code look good. Here are some notes. I will post your grade to CourseWeb.
 
 Messages are missing punctuation: welcome message, visitor type, visitor tour location, and visitor appraisal.
 
